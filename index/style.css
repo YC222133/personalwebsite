@@ -1,0 +1,4 @@
+body{font-family: 微软雅黑; margin: 0 auto; width: 1200px;}
+img{width: 200px; border-radius: 10px;}
+nav a{margin-right: 20px; color: #1E90FF; text-decoration: none;}
+nav a:hover{color: #FF6347;} /* 鼠标悬浮变色 */
